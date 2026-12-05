@@ -7,7 +7,7 @@ toolchain go1.26.8
 require (
 	github.com/go-jose/go-jose/v4 v4.1.4
 	github.com/go-webauthn/webauthn v0.18.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/zitadel/oidc/v3 v3.51.11
 	go.yaml.in/yaml/v3 v3.0.5
 	golang.org/x/time v0.16.0
